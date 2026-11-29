@@ -1,18 +1,6 @@
 {
-  "updated_at": "2026-11-27T20:25:36.325155+00:00",
+  "updated_at": "2026-11-29T21:00:42.936151+00:00",
   "h1_levels": [
-    {
-      "price": 3901.17794,
-      "type": "high"
-    },
-    {
-      "price": 3887.60468,
-      "type": "high"
-    },
-    {
-      "price": 3886.42189,
-      "type": "high"
-    },
     {
       "price": 3891.95921,
       "type": "high"
@@ -67,6 +55,86 @@
     },
     {
       "price": 3617.15981,
+      "type": "low"
+    },
+    {
+      "price": 3654.16488,
+      "type": "low"
+    },
+    {
+      "price": 3654.43564,
+      "type": "low"
+    },
+    {
+      "price": 3654.43564,
+      "type": "low"
+    },
+    {
+      "price": 3654.43644,
+      "type": "low"
+    },
+    {
+      "price": 3654.43644,
+      "type": "low"
+    },
+    {
+      "price": 3654.43649,
+      "type": "low"
+    },
+    {
+      "price": 3654.45921,
+      "type": "low"
+    },
+    {
+      "price": 3654.45922,
+      "type": "low"
+    },
+    {
+      "price": 3654.45922,
+      "type": "low"
+    },
+    {
+      "price": 3654.45922,
+      "type": "low"
+    },
+    {
+      "price": 3654.4552,
+      "type": "low"
+    },
+    {
+      "price": 3654.4552,
+      "type": "low"
+    },
+    {
+      "price": 3654.45521,
+      "type": "low"
+    },
+    {
+      "price": 3654.45521,
+      "type": "low"
+    },
+    {
+      "price": 3654.45521,
+      "type": "low"
+    },
+    {
+      "price": 3654.45521,
+      "type": "low"
+    },
+    {
+      "price": 3654.45521,
+      "type": "low"
+    },
+    {
+      "price": 3654.45522,
+      "type": "low"
+    },
+    {
+      "price": 3654.45522,
+      "type": "low"
+    },
+    {
+      "price": 3652.76144,
       "type": "low"
     }
   ],
@@ -126,8 +194,16 @@
     {
       "price": 3617.15981,
       "type": "low"
+    },
+    {
+      "price": 3654.4552,
+      "type": "low"
+    },
+    {
+      "price": 3654.4552,
+      "type": "low"
     }
   ],
-  "atr_h1": 18.272,
-  "atr_h4": 36.543
+  "atr_h1": 2.07,
+  "atr_h4": 8.711
 }
