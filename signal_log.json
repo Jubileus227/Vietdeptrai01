@@ -6348,5 +6348,41 @@
     "cancel_level": 3637.03,
     "cancel_side": "below",
     "cancel_reason": "Giá đóng cửa vượt qua mức vô hiệu hóa 3637.03 - tiền đề setup không còn, hủy lệnh chờ"
+  },
+  {
+    "time_iso": "2026-12-01T12:00:44.617112+00:00",
+    "direction": "SELL",
+    "entry": 3689.084,
+    "sl": 3701.08,
+    "tp1": 3677.09,
+    "score": 0,
+    "mode": "fade",
+    "confidence": "normal",
+    "entry_type": "limit",
+    "status": "waiting_fill",
+    "timeout_hours": 4,
+    "signal_price": 3660.23092,
+    "order_kind": "limit",
+    "fingerprint": "H4:3659.4-3689.1:FADE:SELL",
+    "cancel_level": 3701.08,
+    "cancel_side": "above"
+  },
+  {
+    "time_iso": "2026-12-01T12:00:44.617112+00:00",
+    "direction": "BUY",
+    "entry": 3659.38449,
+    "sl": 3647.38,
+    "tp1": 3671.39,
+    "score": 0,
+    "mode": "fade",
+    "confidence": "normal",
+    "entry_type": "limit",
+    "status": "waiting_fill",
+    "timeout_hours": 4,
+    "signal_price": 3660.23092,
+    "order_kind": "limit",
+    "fingerprint": "H4:3659.4-3689.1:FADE:BUY",
+    "cancel_level": 3647.38,
+    "cancel_side": "below"
   }
 ]
