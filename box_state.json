@@ -13,7 +13,7 @@
     }
   ],
   "tf": "M15",
-  "state": "spring_ready",
+  "state": "spring_waiting",
   "fingerprint": "M15:3604.3-3622.5:BUY:SPRING",
   "confirmed_at_iso": "2026-12-01T15:30:42.669836+00:00",
   "retest_tol": 4.347,
