@@ -6388,5 +6388,41 @@
     "outcome_candle_iso": "2026-12-01T12:32:00+00:00",
     "outcome_time_iso": "2026-12-01T12:35:30.178942+00:00",
     "usd": 60.03
+  },
+  {
+    "time_iso": "2026-12-01T20:45:31.866269+00:00",
+    "direction": "SELL",
+    "entry": 3625.91466,
+    "sl": 3630.91,
+    "tp1": 3620.92,
+    "score": 0,
+    "mode": "fade",
+    "confidence": "normal",
+    "entry_type": "limit",
+    "status": "waiting_fill",
+    "timeout_hours": 4,
+    "signal_price": 3619.91433,
+    "order_kind": "limit",
+    "fingerprint": "M15:3618.6-3625.9:FADE:SELL",
+    "cancel_level": 3630.91,
+    "cancel_side": "above"
+  },
+  {
+    "time_iso": "2026-12-01T20:45:31.866269+00:00",
+    "direction": "BUY",
+    "entry": 3618.5996,
+    "sl": 3613.6,
+    "tp1": 3623.6,
+    "score": 0,
+    "mode": "fade",
+    "confidence": "normal",
+    "entry_type": "limit",
+    "status": "waiting_fill",
+    "timeout_hours": 4,
+    "signal_price": 3619.91433,
+    "order_kind": "limit",
+    "fingerprint": "M15:3618.6-3625.9:FADE:BUY",
+    "cancel_level": 3613.6,
+    "cancel_side": "below"
   }
 ]
