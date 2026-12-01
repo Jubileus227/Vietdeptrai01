@@ -6377,12 +6377,13 @@
     "mode": "fade",
     "confidence": "normal",
     "entry_type": "limit",
-    "status": "waiting_fill",
+    "status": "pending",
     "timeout_hours": 4,
     "signal_price": 3660.23092,
     "order_kind": "limit",
     "fingerprint": "H4:3659.4-3689.1:FADE:BUY",
     "cancel_level": 3647.38,
-    "cancel_side": "below"
+    "cancel_side": "below",
+    "fill_time_iso": "2026-12-01T12:01:00+00:00"
   }
 ]
