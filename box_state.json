@@ -17,8 +17,8 @@
     }
   ],
   "tf": "M15",
-  "state": "waiting_retest",
+  "state": "ready",
   "fingerprint": "M15:3629.5-3648.6:BUY",
   "confirmed_at_iso": "2026-12-02T15:00:49.665748+00:00",
-  "retest_tol": 3.414
+  "retest_tol": 3.61
 }
