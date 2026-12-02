@@ -6531,12 +6531,13 @@
     "mode": "fade",
     "confidence": "normal",
     "entry_type": "limit",
-    "status": "waiting_fill",
+    "status": "pending",
     "timeout_hours": 4,
     "signal_price": 3662.34826,
     "order_kind": "limit",
     "fingerprint": "H1:3647.1-3678.4:FADE:BUY",
     "cancel_level": 3635.96,
-    "cancel_side": "below"
+    "cancel_side": "below",
+    "fill_time_iso": "2026-12-02T23:49:00+00:00"
   }
 ]
