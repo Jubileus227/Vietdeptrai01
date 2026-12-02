@@ -1,28 +1,24 @@
 {
   "box_high": 3626.07631,
-  "box_low": 3606.3244,
-  "box_mid": 3616.200355,
-  "color": "green",
+  "box_low": 3605.87866,
+  "box_mid": 3615.977485,
+  "color": "red",
   "direction": "SELL",
-  "alignment": "thuận",
+  "alignment": "ngược",
   "confirm_dir": "down",
   "entries": [
     {
-      "label": "low",
-      "price": 3606.3244
-    },
-    {
       "label": "mid",
-      "price": 3616.200355
+      "price": 3615.977485
     },
     {
       "label": "high",
       "price": 3626.07631
     }
   ],
-  "tf": "M15",
+  "tf": "H1",
   "state": "ready",
-  "fingerprint": "M15:3606.3-3626.1:SELL",
-  "confirmed_at_iso": "2026-12-01T21:00:44.471326+00:00",
-  "retest_tol": 2.805
+  "fingerprint": "H1:3605.9-3626.1:SELL",
+  "confirmed_at_iso": "2026-12-02T07:00:44.481592+00:00",
+  "retest_tol": 5.331
 }
