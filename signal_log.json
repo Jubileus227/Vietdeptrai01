@@ -6539,5 +6539,41 @@
     "cancel_level": 3635.96,
     "cancel_side": "below",
     "fill_time_iso": "2026-12-02T23:49:00+00:00"
+  },
+  {
+    "time_iso": "2026-12-03T07:00:51.251078+00:00",
+    "direction": "SELL",
+    "entry": 3675.05322,
+    "sl": 3683.9,
+    "tp1": 3666.21,
+    "score": 0,
+    "mode": "fade",
+    "confidence": "normal",
+    "entry_type": "limit",
+    "status": "waiting_fill",
+    "timeout_hours": 4,
+    "signal_price": 3680.92937,
+    "order_kind": "stop",
+    "fingerprint": "M15:3662.3-3675.1:FADE:SELL",
+    "cancel_level": 3683.9,
+    "cancel_side": "above"
+  },
+  {
+    "time_iso": "2026-12-03T07:00:51.251078+00:00",
+    "direction": "BUY",
+    "entry": 3662.32872,
+    "sl": 3653.48,
+    "tp1": 3671.18,
+    "score": 0,
+    "mode": "fade",
+    "confidence": "normal",
+    "entry_type": "limit",
+    "status": "waiting_fill",
+    "timeout_hours": 4,
+    "signal_price": 3680.92937,
+    "order_kind": "limit",
+    "fingerprint": "M15:3662.3-3675.1:FADE:BUY",
+    "cancel_level": 3653.48,
+    "cancel_side": "below"
   }
 ]
