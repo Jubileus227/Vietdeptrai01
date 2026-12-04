@@ -19,6 +19,6 @@
   "tf": "M15",
   "state": "ready",
   "fingerprint": "M15:3671.0-3687.6:BUY",
-  "confirmed_at_iso": "2026-12-04T04:15:34.639287+00:00",
-  "retest_tol": 2.569
+  "confirmed_at_iso": "2026-12-04T04:45:28.930773+00:00",
+  "retest_tol": 2.65
 }
