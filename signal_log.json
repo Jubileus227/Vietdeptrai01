@@ -6829,12 +6829,13 @@
     "mode": "fade",
     "confidence": "normal",
     "entry_type": "limit",
-    "status": "waiting_fill",
+    "status": "cancelled",
     "timeout_hours": 4,
     "signal_price": 3649.62043,
     "order_kind": "stop",
     "fingerprint": "M15:3662.3-3669.2:FADE:BUY",
     "cancel_level": 3654.82,
-    "cancel_side": "below"
+    "cancel_side": "below",
+    "cancel_reason": "Giá đóng cửa vượt qua mức vô hiệu hóa 3654.82 - tiền đề setup không còn, hủy lệnh chờ"
   }
 ]
