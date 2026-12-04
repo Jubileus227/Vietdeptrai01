@@ -6737,5 +6737,34 @@
     "outcome_candle_iso": "2026-12-04T04:17:00+00:00",
     "outcome_time_iso": "2026-12-04T04:20:40.354891+00:00",
     "usd": -92.82
+  },
+  {
+    "time_iso": "2026-12-04T04:40:37.294247+00:00",
+    "direction": "BUY",
+    "entry": 3679.2830050000002,
+    "sl": 3668.41,
+    "tp1": 3690.16,
+    "score": 0,
+    "mode": "box",
+    "confidence": "low",
+    "entry_type": "limit",
+    "status": "waiting_fill",
+    "timeout_hours": 4,
+    "signal_price": 3686.76284,
+    "order_kind": "limit",
+    "fingerprint": "M15:3671.0-3687.6:BUY",
+    "ctx_score": 0,
+    "ctx_votes": {
+      "Dow": -1,
+      "Ichimoku": 1,
+      "EMA": 1,
+      "MACD": -1,
+      "RSI": 0
+    },
+    "loc_score": 2,
+    "loc_max": 2,
+    "regime": "TREND",
+    "cancel_level": 3679.28,
+    "cancel_side": "below"
   }
 ]
