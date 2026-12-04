@@ -6704,5 +6704,34 @@
     "fingerprint": "M15:3691.4-3722.9:FADE:BUY",
     "cancel_level": 3681.11,
     "cancel_side": "below"
+  },
+  {
+    "time_iso": "2026-12-04T02:40:31.995104+00:00",
+    "direction": "BUY",
+    "entry": 3707.13468,
+    "sl": 3688.57,
+    "tp1": 3725.7,
+    "score": 0,
+    "mode": "box",
+    "confidence": "low",
+    "entry_type": "limit",
+    "status": "waiting_fill",
+    "timeout_hours": 4,
+    "signal_price": 3708.57971,
+    "order_kind": "limit",
+    "fingerprint": "M15:3691.4-3722.9:BUY",
+    "ctx_score": 0,
+    "ctx_votes": {
+      "Dow": -1,
+      "Ichimoku": 1,
+      "EMA": 1,
+      "MACD": -1,
+      "RSI": 0
+    },
+    "loc_score": 2,
+    "loc_max": 2,
+    "regime": "TREND",
+    "cancel_level": 3707.13,
+    "cancel_side": "below"
   }
 ]
