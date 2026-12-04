@@ -6781,7 +6781,7 @@
     "mode": "box",
     "confidence": "low",
     "entry_type": "limit",
-    "status": "pending",
+    "status": "loss",
     "timeout_hours": 4,
     "signal_price": 3672.15513,
     "order_kind": "limit",
@@ -6799,7 +6799,10 @@
     "regime": "TREND",
     "cancel_level": 3662.47,
     "cancel_side": "below",
-    "fill_time_iso": "2026-12-04T05:31:00+00:00"
+    "fill_time_iso": "2026-12-04T05:31:00+00:00",
+    "outcome_candle_iso": "2026-12-04T07:02:00+00:00",
+    "outcome_time_iso": "2026-12-04T07:05:28.789404+00:00",
+    "usd": -109.54
   },
   {
     "time_iso": "2026-12-04T06:15:32.590613+00:00",
