@@ -6954,7 +6954,7 @@
     "mode": "box",
     "confidence": "low",
     "entry_type": "limit",
-    "status": "waiting_fill",
+    "status": "pending",
     "timeout_hours": 4,
     "signal_price": 3792.40678,
     "order_kind": "stop",
@@ -6971,6 +6971,7 @@
     "loc_max": 2,
     "regime": "TREND",
     "cancel_level": 3790.67,
-    "cancel_side": "above"
+    "cancel_side": "above",
+    "fill_time_iso": "2026-12-07T23:16:00+00:00"
   }
 ]
