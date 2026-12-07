@@ -6932,7 +6932,7 @@
     "mode": "box",
     "confidence": "normal",
     "entry_type": "limit",
-    "status": "pending",
+    "status": "win",
     "timeout_hours": 4,
     "signal_price": 3766.74784,
     "order_kind": "limit",
@@ -6950,6 +6950,9 @@
     "regime": "RANGE",
     "cancel_level": 3755.39,
     "cancel_side": "below",
-    "fill_time_iso": "2026-12-07T05:40:00+00:00"
+    "fill_time_iso": "2026-12-07T05:40:00+00:00",
+    "outcome_candle_iso": "2026-12-07T06:16:00+00:00",
+    "outcome_time_iso": "2026-12-07T06:20:32.304281+00:00",
+    "usd": 52.35
   }
 ]
