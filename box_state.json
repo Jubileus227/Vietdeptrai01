@@ -1,0 +1,21 @@
+{
+  "box_high": 3797.94911,
+  "box_low": 3764.01119,
+  "box_mid": 3780.9801500000003,
+  "color": "green",
+  "direction": "BUY",
+  "alignment": "spring",
+  "confirm_dir": "down",
+  "entries": [
+    {
+      "label": "spring",
+      "price": 3764.01119
+    }
+  ],
+  "tf": "H1",
+  "state": "spring_ready",
+  "fingerprint": "H1:3764.0-3797.9:BUY:SPRING",
+  "confirmed_at_iso": "2026-12-07T21:00:43.907264+00:00",
+  "retest_tol": 5.309,
+  "sweep_extreme": 3747.70024
+}
