@@ -6968,13 +6968,16 @@
     "mode": "fade",
     "confidence": "normal",
     "entry_type": "limit",
-    "status": "pending",
+    "status": "win",
     "timeout_hours": 4,
     "signal_price": 3787.21805,
     "order_kind": "limit",
     "fingerprint": "M15:3775.0-3789.0:FADE:BUY",
     "cancel_level": 3769.45,
     "cancel_side": "below",
-    "fill_time_iso": "2026-12-08T07:56:00+00:00"
+    "fill_time_iso": "2026-12-08T07:56:00+00:00",
+    "outcome_candle_iso": "2026-12-08T08:00:00+00:00",
+    "outcome_time_iso": "2026-12-08T08:05:24.283119+00:00",
+    "usd": 27.8
   }
 ]
