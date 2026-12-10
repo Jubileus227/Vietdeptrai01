@@ -6797,13 +6797,14 @@
     "mode": "fade",
     "confidence": "normal",
     "entry_type": "limit",
-    "status": "waiting_fill",
+    "status": "pending",
     "timeout_hours": 4,
     "signal_price": 3779.82515,
     "order_kind": "limit",
     "fingerprint": "H4:3755.4-3823.6:FADE:BUY",
     "cancel_level": 3743.39,
-    "cancel_side": "below"
+    "cancel_side": "below",
+    "fill_time_iso": "2026-12-10T15:03:00+00:00"
   },
   {
     "time_iso": "2026-12-10T14:15:33.828220+00:00",
@@ -6837,13 +6838,17 @@
     "mode": "fade",
     "confidence": "normal",
     "entry_type": "limit",
-    "status": "waiting_fill",
+    "status": "loss",
     "timeout_hours": 4,
     "signal_price": 3776.63446,
     "order_kind": "limit",
     "fingerprint": "M15:3760.9-3779.4:FADE:BUY",
     "cancel_level": 3748.92,
-    "cancel_side": "below"
+    "cancel_side": "below",
+    "fill_time_iso": "2026-12-10T15:02:00+00:00",
+    "outcome_candle_iso": "2026-12-10T15:04:00+00:00",
+    "outcome_time_iso": "2026-12-10T15:05:34.623911+00:00",
+    "usd": -60.01
   },
   {
     "time_iso": "2026-12-10T14:30:43.409880+00:00",
@@ -6877,13 +6882,17 @@
     "mode": "fade",
     "confidence": "normal",
     "entry_type": "limit",
-    "status": "waiting_fill",
+    "status": "loss",
     "timeout_hours": 4,
     "signal_price": 3786.46606,
     "order_kind": "limit",
     "fingerprint": "M15:3760.9-3792.3:FADE:BUY",
     "cancel_level": 3748.92,
-    "cancel_side": "below"
+    "cancel_side": "below",
+    "fill_time_iso": "2026-12-10T15:02:00+00:00",
+    "outcome_candle_iso": "2026-12-10T15:04:00+00:00",
+    "outcome_time_iso": "2026-12-10T15:05:34.623911+00:00",
+    "usd": -60.01
   },
   {
     "time_iso": "2026-12-10T15:00:43.002325+00:00",
@@ -6913,12 +6922,16 @@
     "mode": "fade",
     "confidence": "normal",
     "entry_type": "limit",
-    "status": "waiting_fill",
+    "status": "loss",
     "timeout_hours": 4,
     "signal_price": 3767.31722,
     "order_kind": "limit",
     "fingerprint": "H1:3760.9-3816.4:FADE:BUY",
     "cancel_level": 3748.92,
-    "cancel_side": "below"
+    "cancel_side": "below",
+    "fill_time_iso": "2026-12-10T15:02:00+00:00",
+    "outcome_candle_iso": "2026-12-10T15:04:00+00:00",
+    "outcome_time_iso": "2026-12-10T15:05:34.623911+00:00",
+    "usd": -60.01
   }
 ]
