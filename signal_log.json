@@ -6897,7 +6897,7 @@
     "mode": "box",
     "confidence": "low",
     "entry_type": "limit",
-    "status": "pending",
+    "status": "loss",
     "timeout_hours": 4,
     "signal_price": 3733.38311,
     "order_kind": "limit",
@@ -6915,7 +6915,10 @@
     "regime": "RANGE",
     "cancel_level": 3729.64,
     "cancel_side": "below",
-    "fill_time_iso": "2026-12-14T01:16:00+00:00"
+    "fill_time_iso": "2026-12-14T01:16:00+00:00",
+    "outcome_candle_iso": "2026-12-14T01:31:00+00:00",
+    "outcome_time_iso": "2026-12-14T01:35:34.881865+00:00",
+    "usd": -25.01
   },
   {
     "time_iso": "2026-12-14T01:05:34.613594+00:00",
@@ -6927,7 +6930,7 @@
     "mode": "box",
     "confidence": "low",
     "entry_type": "limit",
-    "status": "pending",
+    "status": "loss",
     "timeout_hours": 4,
     "signal_price": 3742.72735,
     "order_kind": "limit",
@@ -6945,6 +6948,9 @@
     "regime": "RANGE",
     "cancel_level": 3730.35,
     "cancel_side": "below",
-    "fill_time_iso": "2026-12-14T01:11:00+00:00"
+    "fill_time_iso": "2026-12-14T01:11:00+00:00",
+    "outcome_candle_iso": "2026-12-14T01:32:00+00:00",
+    "outcome_time_iso": "2026-12-14T01:35:34.881865+00:00",
+    "usd": -32.91
   }
 ]
