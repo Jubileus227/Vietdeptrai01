@@ -1,0 +1,24 @@
+{
+  "box_high": 3670.23284,
+  "box_low": 3657.77827,
+  "box_mid": 3664.0055549999997,
+  "color": "green",
+  "direction": "BUY",
+  "alignment": "ngược",
+  "confirm_dir": "up",
+  "entries": [
+    {
+      "label": "mid",
+      "price": 3664.0055549999997
+    },
+    {
+      "label": "low",
+      "price": 3657.77827
+    }
+  ],
+  "tf": "M15",
+  "state": "waiting_retest",
+  "fingerprint": "M15:3657.8-3670.2:BUY",
+  "confirmed_at_iso": "2026-12-15T00:30:32.175240+00:00",
+  "retest_tol": 2.069
+}
