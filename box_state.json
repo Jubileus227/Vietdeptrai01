@@ -16,6 +16,6 @@
   "state": "spring_ready",
   "fingerprint": "M15:3647.0-3662.7:SELL:SPRING",
   "confirmed_at_iso": "2026-12-16T12:15:32.821435+00:00",
-  "retest_tol": 2.201,
+  "retest_tol": 2.136,
   "sweep_extreme": 3670.64503
 }
