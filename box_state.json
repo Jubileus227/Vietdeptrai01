@@ -13,7 +13,7 @@
     }
   ],
   "tf": "H1",
-  "state": "spring_waiting",
+  "state": "spring_ready",
   "fingerprint": "H1:3626.6-3663.0:BUY:SPRING",
   "confirmed_at_iso": "2026-12-18T14:00:46.968030+00:00",
   "retest_tol": 4.171,
