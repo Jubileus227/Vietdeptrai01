@@ -1,38 +1,5 @@
 [
   {
-    "time_iso": "2026-10-26T01:15:28.959733+00:00",
-    "direction": "SELL",
-    "entry": 3995.6503949999997,
-    "sl": 4005.93,
-    "tp1": 3985.37,
-    "score": 0,
-    "mode": "box",
-    "confidence": "low",
-    "entry_type": "limit",
-    "status": "win",
-    "timeout_hours": 4,
-    "signal_price": 3994.96136,
-    "order_kind": "limit",
-    "fingerprint": "M15:3990.5-4000.8:SELL",
-    "ctx_score": 3,
-    "ctx_votes": {
-      "Dow": 0,
-      "Ichimoku": 1,
-      "EMA": 1,
-      "MACD": 1,
-      "RSI": 0
-    },
-    "loc_score": 1,
-    "loc_max": 2,
-    "regime": "RANGE",
-    "cancel_level": 3995.65,
-    "cancel_side": "above",
-    "fill_time_iso": "2026-10-26T01:16:00+00:00",
-    "outcome_candle_iso": "2026-10-26T01:40:00+00:00",
-    "outcome_time_iso": "2026-10-26T01:45:32.937971+00:00",
-    "usd": 51.4
-  },
-  {
     "time_iso": "2026-10-26T01:30:38.511079+00:00",
     "direction": "SELL",
     "entry": 3999.09312,
@@ -7021,5 +6988,34 @@
     "outcome_candle_iso": "2026-12-18T13:22:00+00:00",
     "outcome_time_iso": "2026-12-18T13:25:33.117583+00:00",
     "usd": 46.29
+  },
+  {
+    "time_iso": "2026-12-18T17:15:51.118750+00:00",
+    "direction": "SELL",
+    "entry": 3652.640725,
+    "sl": 3659.79,
+    "tp1": 3645.49,
+    "score": 0,
+    "mode": "box",
+    "confidence": "low",
+    "entry_type": "limit",
+    "status": "waiting_fill",
+    "timeout_hours": 4,
+    "signal_price": 3649.13239,
+    "order_kind": "limit",
+    "fingerprint": "M15:3651.9-3653.4:SELL",
+    "ctx_score": 2,
+    "ctx_votes": {
+      "Dow": 1,
+      "Ichimoku": 1,
+      "EMA": 1,
+      "MACD": -1,
+      "RSI": 0
+    },
+    "loc_score": 0,
+    "loc_max": 2,
+    "regime": "TREND",
+    "cancel_level": 3652.64,
+    "cancel_side": "above"
   }
 ]
