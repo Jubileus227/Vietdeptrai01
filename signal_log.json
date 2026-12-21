@@ -7014,12 +7014,13 @@
     "mode": "fade",
     "confidence": "normal",
     "entry_type": "limit",
-    "status": "waiting_fill",
+    "status": "pending",
     "timeout_hours": 4,
     "signal_price": 3657.28887,
     "order_kind": "stop",
     "fingerprint": "H4:3657.8-3676.0:FADE:BUY",
     "cancel_level": 3647.66,
-    "cancel_side": "below"
+    "cancel_side": "below",
+    "fill_time_iso": "2026-12-21T04:01:00+00:00"
   }
 ]
