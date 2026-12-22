@@ -7028,7 +7028,7 @@
     "mode": "box",
     "confidence": "normal",
     "entry_type": "limit",
-    "status": "pending",
+    "status": "loss",
     "timeout_hours": 4,
     "signal_price": 3624.204,
     "order_kind": "limit",
@@ -7046,6 +7046,9 @@
     "regime": "CHUYỂN TIẾP",
     "cancel_level": 3621.03,
     "cancel_side": "below",
-    "fill_time_iso": "2026-12-22T00:18:00+00:00"
+    "fill_time_iso": "2026-12-22T00:18:00+00:00",
+    "outcome_candle_iso": "2026-12-22T00:40:00+00:00",
+    "outcome_time_iso": "2026-12-22T00:45:37.687266+00:00",
+    "usd": -25.0
   }
 ]
