@@ -17,7 +17,7 @@
     }
   ],
   "tf": "H1",
-  "state": "waiting_retest",
+  "state": "ready",
   "fingerprint": "H1:3645.2-3670.9:SELL",
   "confirmed_at_iso": "2026-12-24T06:00:42.428354+00:00",
   "retest_tol": 3.592
