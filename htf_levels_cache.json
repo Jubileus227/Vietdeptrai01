@@ -1,10 +1,6 @@
 {
-  "updated_at": "2026-12-25T20:25:33.099778+00:00",
+  "updated_at": "2026-12-27T21:01:03.556887+00:00",
   "h1_levels": [
-    {
-      "price": 3749.84553,
-      "type": "high"
-    },
     {
       "price": 3726.08391,
       "type": "high"
@@ -62,27 +58,95 @@
       "type": "high"
     },
     {
-      "price": 3638.34819,
-      "type": "low"
-    },
-    {
       "price": 3640.94979,
       "type": "high"
     },
     {
-      "price": 3637.1572,
-      "type": "low"
+      "price": 3640.59322,
+      "type": "high"
     },
     {
-      "price": 3637.4218,
-      "type": "low"
+      "price": 3646.44107,
+      "type": "high"
+    },
+    {
+      "price": 3648.00158,
+      "type": "high"
+    },
+    {
+      "price": 3639.88354,
+      "type": "high"
+    },
+    {
+      "price": 3639.88126,
+      "type": "high"
+    },
+    {
+      "price": 3639.88126,
+      "type": "high"
+    },
+    {
+      "price": 3639.88126,
+      "type": "high"
+    },
+    {
+      "price": 3639.88126,
+      "type": "high"
+    },
+    {
+      "price": 3639.88126,
+      "type": "high"
+    },
+    {
+      "price": 3639.88126,
+      "type": "high"
+    },
+    {
+      "price": 3639.88126,
+      "type": "high"
+    },
+    {
+      "price": 3639.88126,
+      "type": "high"
+    },
+    {
+      "price": 3639.88126,
+      "type": "high"
+    },
+    {
+      "price": 3639.88125,
+      "type": "high"
+    },
+    {
+      "price": 3639.88125,
+      "type": "high"
+    },
+    {
+      "price": 3639.88125,
+      "type": "high"
+    },
+    {
+      "price": 3639.88125,
+      "type": "high"
+    },
+    {
+      "price": 3639.88125,
+      "type": "high"
+    },
+    {
+      "price": 3639.88125,
+      "type": "high"
+    },
+    {
+      "price": 3639.88125,
+      "type": "high"
+    },
+    {
+      "price": 3642.13739,
+      "type": "high"
     }
   ],
   "h4_levels": [
-    {
-      "price": 3426.47957,
-      "type": "low"
-    },
     {
       "price": 3556.04072,
       "type": "low"
@@ -140,14 +204,18 @@
       "type": "low"
     },
     {
-      "price": 3640.94979,
+      "price": 3648.00158,
       "type": "high"
     },
     {
-      "price": 3637.1572,
-      "type": "low"
+      "price": 3639.88126,
+      "type": "high"
+    },
+    {
+      "price": 3642.13739,
+      "type": "high"
     }
   ],
-  "atr_h1": 1.938,
-  "atr_h4": 9.879
+  "atr_h1": 0.945,
+  "atr_h4": 3.847
 }
