@@ -1,0 +1,21 @@
+{
+  "box_high": 3614.1203,
+  "box_low": 3594.55627,
+  "box_mid": 3604.338285,
+  "color": "green",
+  "direction": "SELL",
+  "alignment": "spring",
+  "confirm_dir": "up",
+  "entries": [
+    {
+      "label": "spring",
+      "price": 3614.1203
+    }
+  ],
+  "tf": "M15",
+  "state": "spring_ready",
+  "fingerprint": "M15:3594.6-3614.1:SELL:SPRING",
+  "confirmed_at_iso": "2026-12-28T22:30:40.414450+00:00",
+  "retest_tol": 0.802,
+  "sweep_extreme": 3620.78116
+}
