@@ -6868,7 +6868,7 @@
     "mode": "fade",
     "confidence": "normal",
     "entry_type": "limit",
-    "status": "waiting_fill",
+    "status": "expired",
     "timeout_hours": 4,
     "signal_price": 3594.01246,
     "order_kind": "limit",
@@ -6952,12 +6952,13 @@
     "mode": "fade",
     "confidence": "normal",
     "entry_type": "limit",
-    "status": "waiting_fill",
+    "status": "cancelled",
     "timeout_hours": 4,
     "signal_price": 3574.97139,
     "order_kind": "stop",
     "fingerprint": "M15:3585.3-3591.7:FADE:BUY",
     "cancel_level": 3580.09,
-    "cancel_side": "below"
+    "cancel_side": "below",
+    "cancel_reason": "Giá đóng cửa vượt qua mức vô hiệu hóa 3580.09 - tiền đề setup không còn, hủy lệnh chờ"
   }
 ]
