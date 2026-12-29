@@ -1,28 +1,6 @@
 [
   {
     "time_iso": "2026-11-08T22:45:25.153995+00:00",
-    "direction": "SELL",
-    "entry": 4069.34158,
-    "sl": 4074.34,
-    "tp1": 4064.34,
-    "score": 0,
-    "mode": "fade",
-    "confidence": "normal",
-    "entry_type": "limit",
-    "status": "win",
-    "timeout_hours": 4,
-    "signal_price": 4067.32037,
-    "order_kind": "limit",
-    "fingerprint": "M15:4065.7-4069.3:FADE:SELL",
-    "cancel_level": 4074.34,
-    "cancel_side": "above",
-    "fill_time_iso": "2026-11-08T23:00:00+00:00",
-    "outcome_candle_iso": "2026-11-08T23:01:00+00:00",
-    "outcome_time_iso": "2026-11-08T23:05:35.329090+00:00",
-    "usd": 25.01
-  },
-  {
-    "time_iso": "2026-11-08T22:45:25.153995+00:00",
     "direction": "BUY",
     "entry": 4065.70174,
     "sl": 4060.7,
@@ -6960,5 +6938,34 @@
     "cancel_level": 3589.84,
     "cancel_side": "below",
     "cancel_reason": "Giá đóng cửa vượt qua mức vô hiệu hóa 3589.84 - tiền đề setup không còn, hủy lệnh chờ"
+  },
+  {
+    "time_iso": "2026-12-29T15:00:42.289567+00:00",
+    "direction": "SELL",
+    "entry": 3585.38787,
+    "sl": 3604.76,
+    "tp1": 3566.02,
+    "score": 0,
+    "mode": "box",
+    "confidence": "normal",
+    "entry_type": "limit",
+    "status": "waiting_fill",
+    "timeout_hours": 4,
+    "signal_price": 3575.7252,
+    "order_kind": "limit",
+    "fingerprint": "H1:3585.4-3616.6:SELL",
+    "ctx_score": 3,
+    "ctx_votes": {
+      "Dow": 0,
+      "Ichimoku": 1,
+      "EMA": 1,
+      "MACD": 1,
+      "RSI": 0
+    },
+    "loc_score": 1,
+    "loc_max": 2,
+    "regime": "CHUYỂN TIẾP",
+    "cancel_level": 3600.97,
+    "cancel_side": "above"
   }
 ]
