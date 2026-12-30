@@ -6940,7 +6940,7 @@
     "mode": "box",
     "confidence": "normal",
     "entry_type": "limit",
-    "status": "waiting_fill",
+    "status": "cancelled",
     "timeout_hours": 4,
     "signal_price": 3548.55676,
     "order_kind": "stop",
@@ -6957,6 +6957,7 @@
     "loc_max": 2,
     "regime": "TREND",
     "cancel_level": 3551.14,
-    "cancel_side": "above"
+    "cancel_side": "above",
+    "cancel_reason": "Giá đóng cửa vượt qua mức vô hiệu hóa 3551.14 - tiền đề setup không còn, hủy lệnh chờ"
   }
 ]
