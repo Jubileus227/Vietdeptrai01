@@ -3,19 +3,22 @@
   "box_low": 3534.88416,
   "box_mid": 3543.641015,
   "color": "green",
-  "direction": "SELL",
-  "alignment": "spring",
+  "direction": "BUY",
+  "alignment": "ngược",
   "confirm_dir": "up",
   "entries": [
     {
-      "label": "spring",
-      "price": 3552.39787
+      "label": "mid",
+      "price": 3543.641015
+    },
+    {
+      "label": "low",
+      "price": 3534.88416
     }
   ],
   "tf": "M15",
-  "state": "spring_ready",
-  "fingerprint": "M15:3534.9-3552.4:SELL:SPRING",
-  "confirmed_at_iso": "2026-12-30T02:15:38.107281+00:00",
-  "retest_tol": 2.389,
-  "sweep_extreme": 3557.46517
+  "state": "ready",
+  "fingerprint": "M15:3534.9-3552.4:BUY",
+  "confirmed_at_iso": "2026-12-30T02:30:43.615871+00:00",
+  "retest_tol": 2.288
 }
