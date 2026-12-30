@@ -1,24 +1,24 @@
 {
-  "box_high": 3582.60541,
-  "box_low": 3560.36601,
-  "box_mid": 3571.48571,
-  "color": "red",
-  "direction": "SELL",
+  "box_high": 3557.46517,
+  "box_low": 3533.03609,
+  "box_mid": 3545.25063,
+  "color": "green",
+  "direction": "BUY",
   "alignment": "ngược",
-  "confirm_dir": "down",
+  "confirm_dir": "up",
   "entries": [
     {
       "label": "mid",
-      "price": 3571.48571
+      "price": 3545.25063
     },
     {
-      "label": "high",
-      "price": 3582.60541
+      "label": "low",
+      "price": 3533.03609
     }
   ],
-  "tf": "M15",
+  "tf": "H1",
   "state": "waiting_retest",
-  "fingerprint": "M15:3560.4-3582.6:SELL",
-  "confirmed_at_iso": "2026-12-30T05:15:55.296276+00:00",
-  "retest_tol": 1.833
+  "fingerprint": "H1:3533.0-3557.5:BUY",
+  "confirmed_at_iso": "2026-12-30T06:00:51.324610+00:00",
+  "retest_tol": 3.253
 }
