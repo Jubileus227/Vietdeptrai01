@@ -6908,13 +6908,14 @@
     "mode": "fade",
     "confidence": "normal",
     "entry_type": "limit",
-    "status": "waiting_fill",
+    "status": "pending",
     "timeout_hours": 4,
     "signal_price": 3541.40406,
     "order_kind": "limit",
     "fingerprint": "M15:3539.1-3546.3:FADE:SELL",
     "cancel_level": 3551.28,
-    "cancel_side": "above"
+    "cancel_side": "above",
+    "fill_time_iso": "2026-12-30T00:40:00+00:00"
   },
   {
     "time_iso": "2026-12-30T00:15:36.803021+00:00",
