@@ -20,5 +20,5 @@
   "state": "waiting_retest",
   "fingerprint": "M15:3540.9-3546.0:BUY",
   "confirmed_at_iso": "2026-12-31T13:15:47.937903+00:00",
-  "retest_tol": 1.59
+  "retest_tol": 1.6
 }
